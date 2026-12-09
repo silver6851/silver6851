@@ -1,7 +1,3 @@
-- 👋 Hola, sou @silver6851
-- 👀 Me gusta todo el mundo de la tecnologia y la programacion
-- 🌱 Estoy aprendiendo LUA ...
-- 📫 Contactame en mi discord: s_6851 ...
 
 
 <!---
